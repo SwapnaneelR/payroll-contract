@@ -3,6 +3,13 @@
 > Automate employee salaries on-chain. Trustless, transparent, and borderless payroll powered by the Stellar network.
 
 ---
+# 🚀 Contract address
+`
+Link: https://stellar.expert/explorer/testnet/contract/CCPGENCKQ3POGZB5KQINKY45KWSVQZDBDOF3GDTHURHKAAZTNTWPOX6R
+`
+```
+ Slug: CCPGENCKQ3POGZB5KQINKY45KWSVQZDBDOF3GDTHURHKAAZTNTWPOX6R
+```
 <img width="1834" height="942" alt="image" src="https://github.com/user-attachments/assets/492600bf-b87b-492a-bf0c-edfbf8dca9f2" />
 
 ## 📌 Project Description
