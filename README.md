@@ -4,9 +4,9 @@
 
 ---
 # 🚀 Contract address
-`
+```
 Link: https://stellar.expert/explorer/testnet/contract/CCPGENCKQ3POGZB5KQINKY45KWSVQZDBDOF3GDTHURHKAAZTNTWPOX6R
-`
+```
 ```
  Slug: CCPGENCKQ3POGZB5KQINKY45KWSVQZDBDOF3GDTHURHKAAZTNTWPOX6R
 ```
